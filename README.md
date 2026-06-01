@@ -28,6 +28,6 @@ Passionate about technology, design and building impactful digital products.
 ## Connect with Me
 <p align="left">
     <a href="https://instagram.com/lzceriaco" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" /></a>
-    <a href="https://linkedin.com/in/luizceriaco" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
+    <a href="https://linkedin.com/in/lzceriaco" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
     <a href="mailto:ceriacoluiz@gmail.com"> <img src="https://skillicons.dev/icons?i=gmail" /></a> 
 </p>
